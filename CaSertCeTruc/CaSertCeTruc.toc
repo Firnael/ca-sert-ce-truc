@@ -1,0 +1,32 @@
+## Interface: 16001
+## Title: |cffffd100Ça sert|r ce truc ?
+## Author: Audron
+## Version: 1.0.0
+## Notes: Says on an item's tooltip what it is still good for: a quest, a recipe, a tool, your gear.
+## Notes-frFR: Dit dans l'infobulle d'un objet à quoi il sert encore : une quête, une recette, un outil, votre équipement.
+## Category: Bags & Inventory
+## IconTexture: Interface\AddOns\CaSertCeTruc\Media\Logo
+## Dependencies: QuestieDB
+## OptionalDeps: Baganator
+## X-License: MIT
+## SavedVariables: CaSertCeTrucDB
+## SavedVariablesPerCharacter: CaSertCeTrucCharDB
+
+Locales.lua
+Core.lua
+Look.lua
+Data\Reagents.lua
+Data\Skills.lua
+Data\Tools.lua
+Data\SpellReagents.lua
+Data\Starts.lua
+Data\Vanilla.lua
+Data\Openable.lua
+Data\PetFood.lua
+Quests.lua
+Crafts.lua
+Facts.lua
+Verdict.lua
+Tooltip.lua
+Outline.lua
+Options.lua
