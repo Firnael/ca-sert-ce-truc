@@ -33,6 +33,8 @@ allégé : tout passe par l'infobulle, sans fenêtre à part.
   quête de votre journal demande, là où le jeu ne les entoure pas déjà de doré : butin blanc,
   viande, herbes, tout ce que vous pourriez vendre par erreur. Marche dans les sacs du jeu, à la
   banque, chez le marchand, et avec Baganator.
+- **Sac Plein** : s'il est installé, il s'appuie sur ces verdicts pour choisir quoi proposer de
+  jeter (`CaSertCeTruc.Verdict`, décrit dans `API.lua`, est ouvert aux autres addons).
 - Icône devant chaque raison (point d'exclamation de quête, icône du métier…), en option.
 - Interface en français et en anglais ; les textes des infobulles du jeu sont reconnus en
   français d'abord.

@@ -27,6 +27,7 @@ Quests.lua
 Crafts.lua
 Facts.lua
 Verdict.lua
+API.lua
 Tooltip.lua
 Outline.lua
 Options.lua

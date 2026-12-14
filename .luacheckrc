@@ -6,9 +6,9 @@ max_line_length = false   -- descriptions and translations are kept whole, one s
 ignore = { "212/self" }   -- callbacks take `self` whether they use it or not
 exclude_files = { "tools/" }
 
--- Globals the addon writes: its saved data and its slash command.
+-- Globals the addon writes: its API for other addons, its saved data and its slash command.
 globals = {
-    "CaSertCeTrucDB", "CaSertCeTrucCharDB", "SlashCmdList", "SLASH_CASERTCETRUC1",
+    "CaSertCeTruc", "CaSertCeTrucDB", "CaSertCeTrucCharDB", "SlashCmdList", "SLASH_CASERTCETRUC1",
     "ColorPickerFrame",   -- the older colour picker reads its callbacks off the frame
 }
 
