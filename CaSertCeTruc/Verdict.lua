@@ -45,7 +45,7 @@ end
 -- Quests
 -----------------------------
 local function QuestName(use)
-    if use.status == ns.REPEATABLE then return use.name, ns.REPEATABLE end   -- its level misleads
+    if use.status == ns.REPEATABLE then return use.name, ns.DAILY end   -- its level misleads
     local name = use.questLevel and L["[%d] %s"]:format(use.questLevel, use.name) or use.name
     return name, ns.QuestColor(use.questLevel)
 end
