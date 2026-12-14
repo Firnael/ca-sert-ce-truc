@@ -1,7 +1,7 @@
 ## Interface: 16001
 ## Title: |cffffd100Ça sert|r ce truc ?
 ## Author: Audron
-## Version: 1.1.0
+## Version: 1.1.1
 ## Notes: Says on an item's tooltip what it is still good for: a quest, a recipe, a tool, your gear.
 ## Notes-frFR: Dit dans l'infobulle d'un objet à quoi il sert encore : une quête, une recette, un outil, votre équipement.
 ## Category: Bags & Inventory
